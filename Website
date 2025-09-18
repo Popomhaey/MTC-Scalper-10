@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MTC Scalper 10 - Professional Forex Trading Bot</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
+        }
+        .pricing-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .currency-toggle {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+        .currency-toggle.active {
+            background-color: #3b82f6;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <i data-feather="trending-up" class="h-8 w-8 text-blue-600"></i>
+                        <span class="ml-2 text-xl font-bold text-gray-900">MTC Scalper 10</span>
+                    </div>
+                </div>
+                <div class="hidden md:ml-6 md:flex md:items-center md:space-x-8">
+                    <a href="#home" class="text-gray-900 hover:text-blue-600 px-3 py-2 text-sm font-medium">Home</a>
+                    <a href="#about" class="text-gray-900 hover:text-blue-600 px-3 py-2 text-sm font-medium">About</a>
+                    <a href="#pricing" class="text-gray-900 hover:text-blue-600 px-3 py-2 text-sm font-medium">Pricing</a>
+                    <a href="#testimonials" class="text-gray-900 hover:text-blue-600 px-3 py-2 text-sm font-medium">Testimonials</a>
+                    <a href="#faq" class="text-gray-900 hover:text-blue-600 px-3 py-2 text-sm font-medium">FAQ</a>
+                    <a href="#contact" class="text-gray-900 hover:text-blue-600 px-3 py-2 text-sm font-medium">Contact</a>
+                    <a href="#pricing" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-md text-sm font-medium">Subscribe Now</a>
+                </div>
+                <div class="-mr-2 flex items-center md:hidden">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-blue-500" aria-controls="mobile-menu" aria-expanded="false">
+                        <i data-feather="menu" class="block h-6 w-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="gradient-bg text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="md:flex md:items-center md:justify-between">
+                <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-6">Powerful Forex Trading Bot for Smart Money Trading</h1>
+                    <p class="text-lg text-blue-100 mb-8">MTC Scalper 10 combines high win-rate strategies with real-time signals to maximize your trading profits. Designed for both beginners and professionals.</p>
+                    <div class="flex space-x-4">
+                        <a href="#pricing" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-md text-lg font-medium">Subscribe Now</a>
+                        <a href="#about" class="bg-transparent hover:bg-blue-700 text-white border border-white px-6 py-3 rounded-md text-lg font-medium">Learn More</a>
+                    </div>
+                </div>
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <img src="http://static.photos/finance/1024x576/10" alt="Forex Trading Dashboard" class="rounded-lg shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Why Choose MTC Scalper 10?</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">Our trading bot is designed to give you the competitive edge in the forex market</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm hover:shadow-md transition-all" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bg-blue-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
+                        <i data-feather="bar-chart-2" class="text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">High Win-Rate</h3>
+                    <p class="text-gray-600">Proven strategies with consistent performance and high accuracy rates.</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm hover:shadow-md transition-all" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bg-blue-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
+                        <i data-feather="zap" class="text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Real-Time Signals</h3>
+                    <p class="text-gray-600">Instant notifications for trading opportunities as they emerge in the market.</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm hover:shadow-md transition-all" data-aos="fade-up" data-aos-delay="300">
+                    <div class="bg-blue-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
+                        <i data-feather="user" class="text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">User-Friendly</h3>
+                    <p class="text-gray-600">Simple setup and intuitive interface for traders of all experience levels.</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm hover:shadow-md transition-all" data-aos="fade-up" data-aos-delay="400">
+                    <div class="bg-blue-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
+                        <i data-feather="cpu" class="text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Broker Compatibility</h3>
+                    <p class="text-gray-600">Works seamlessly with all major forex brokers and trading platforms.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="md:flex md:items-center md:space-x-12">
+                <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                    <img src="http://static.photos/technology/1024x576/15" alt="Trading Analysis" class="rounded-lg shadow-xl">
+                </div>
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-6">About MTC Scalper 10</h2>
+                    <p class="text-lg text-gray-600 mb-6">MTC Scalper 10 is a cutting-edge forex trading bot designed for scalping and smart money trading strategies. Our algorithm analyzes market conditions in real-time to identify high-probability trading opportunities.</p>
+                    <p class="text-lg text-gray-600 mb-6">Built by professional traders with years of experience, the bot combines technical indicators with price action analysis to execute trades with precision and speed that human traders can't match.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 mt-1">
+                                <i data-feather="check-circle" class="text-green-500"></i>
+                            </div>
+                            <p class="ml-3 text-gray-700">Automated trading 24/5 without emotional decisions</p>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 mt-1">
+                                <i data-feather="check-circle" class="text-green-500"></i>
+                            </div>
+                            <p class="ml-3 text-gray-700">Backtested strategies with proven results</p>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 mt-1">
+                                <i data-feather="check-circle" class="text-green-500"></i>
+                            </div>
+                            <p class="ml-3 text-gray-700">Suitable for both beginners and experienced traders</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Simple, Transparent Pricing</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">Choose the plan that fits your trading needs</p>
+                <div class="mt-6 inline-flex rounded-md shadow-sm currency-toggle p-1">
+                    <button type="button" class="currency-btn active px-4 py-2 text-sm font-medium rounded-md text-white" data-currency="usd">
+                        USD
+                    </button>
+                    <button type="button" class="currency-btn px-4 py-2 text-sm font-medium rounded-md text-white" data-currency="ngn">
+                        NGN
+                    </button>
+                </div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- 1 Month Plan -->
+                <div class="bg-white border border-gray-200 rounded-lg shadow-sm overflow-hidden pricing-card transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="px-6 py-8">
+                        <h3 class="text-lg font-medium text-gray-900">1 Month</h3>
+                        <div class="mt-4 flex items-baseline">
+                            <span class="text-4xl font-bold text-gray-900 usd-price">$70</span>
+                            <span class="text-4xl font-bold text-gray-900 ngn-price hidden">₦110,000</span>
+                            <span class="ml-1 text-lg font-medium text-gray-500">/month</span>
+                        </div>
+                        <p class="mt-4 text-gray-500">Perfect for testing the bot</p>
+                    </div>
+                    <div class="px-6 pt-6 pb-8 bg-gray-50">
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i data-feather="check" class="h-5 w-5 text-green-500"></i>
+                                <p class="ml-3 text-gray-700">Full access to all features</p>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="h-5 w-5 text-green-500"></i>
+                                <p class="ml-3 text-gray-700">24/7 customer support</p>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="h-5 w-5 text-green-500"></i>
+                                <p class="ml-3 text-gray-700">Regular updates</p>
+                            </li>
+                        </ul>
+                        <div class="mt-8">
+                            <button class="w-full bg-blue-600 hover:bg-blue-700 text-white px-4 py-3 rounded-md font-medium">Subscribe Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 3 Months Plan -->
+                <div class="bg-white border border-gray-200 rounded-lg shadow-sm overflow-hidden pricing-card transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="px-6 py-8">
+                        <h3 class="text-lg font-medium text-gray-900">3 Months</h3>
+                        <div class="mt-4 flex items-baseline">
+                            <span class="text-4xl font-bold text-gray-900 usd-price">$150</span>
+                            <span class="text-4xl font-bold text-gray-900 ngn-price hidden">₦235,000</span>
+                            <span class="ml-1 text-lg font-medium text-gray-500">/3 months</span>
+                        </div>
+                        <p class="mt-4 text-gray-500">Save 28% compared to monthly</p>
+                    </div>
+                    <div class="px-6 pt-6 pb-8 bg-gray-50">
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i data-feather="check" class="h-5 w-5 text-green-500"></i>
+                                <p class="ml-3 text-gray-700">Everything in 1 Month</p>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="h-5 w-5 text-green-500"></i>
+                                <p class="ml-3 text-gray-700">Priority support</p>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="h-5 w-5 text-green-500"></i>
+                                <p class="ml-3 text-gray-700">Exclusive webinars</p>
+                            </li>
+                        </ul>
+                        <div class="mt-8">
+                            <button class="w-full bg-blue-600 hover:bg-blue-700 text-white px-4 py-3 rounded-md font-medium">Subscribe Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 1 Year Plan -->
+                <div class="bg-white border-2 border-blue-500 rounded-lg shadow-sm overflow-hidden pricing-card transition-all duration-300 transform scale-105" data-aos="fade-up" data-aos-delay="300">
+                    <div class="px-6 py-8 bg-blue-50">
+                        <div class="absolute top-0 right-0 mr-4 -mt-4">
+                            <span class="bg-blue-600 text-white text-xs font-semibold px-3 py-1 rounded-full">POPULAR</span>
+                        </div>
+                        <h3 class="text-lg font-medium text-gray-900">1 Year</h3>
+                        <div class="mt-4 flex items-baseline">
+                            <span class="text-4xl font-bold text-gray-900 usd-price">$500</span>
+                            <span class="text-4xl font-bold text-gray-900 ngn-price hidden">₦775,000</span>
+                            <span class="ml-1 text-lg font-medium text-gray-500">/year</span>
+                        </div>
+                        <p class="mt-4 text-gray-500">Save 40% compared to monthly</p>
+                    </div>
+                    <div class="px-6 pt-6 pb-8 bg-gray-50">
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i data-feather="check" class="h-5 w-5 text-green-500"></i>
+                                <p class="ml-3 text-gray-700">Everything in 3 Months</p>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="h-5 w-5 text-green-500"></i>
+                                <p class="ml-3 text-gray-700">Personal account manager</p>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="h-5 w-5 text-green-500"></i>
+                                <p class="ml-3 text-gray-700">Advanced strategy guides</p>
+                            </li>
+                        </ul>
+                        <div class="mt-8">
+                            <button class="w-full bg-blue-600 hover:bg-blue-700 text-white px-4 py-3 rounded-md font-medium">Subscribe Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Lifetime Plan -->
+                <div class="bg-white border border-gray-200 rounded-lg shadow-sm overflow-hidden pricing-card transition-all duration-300" data-aos="fade-up" data-aos-delay="400">
+                    <div class="px-6 py-8">
+                        <h3 class="text-lg font-medium text-gray-900">Lifetime</h3>
+                        <div class="mt-4 flex items-baseline">
+                            <span class="text-4xl font-bold text-gray-900 usd-price">$1,000</span>
+                            <span class="text-4xl font-bold text-gray-900 ngn-price hidden">₦1,550,000</span>
+                            <span class="ml-1 text-lg font-medium text-gray-500">one-time</span>
+                        </div>
+                        <p class="mt-4 text-gray-500">Best value for serious traders</p>
+                    </div>
+                    <div class="px-6 pt-6 pb-8 bg-gray-50">
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i data-feather="check" class="h-5 w-5 text-green-500"></i>
+                                <p class="ml-3 text-gray-700">Everything in 1 Year</p>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="h-5 w-5 text-green-500"></i>
+                                <p class="ml-3 text-gray-700">Lifetime updates</p>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="h-5 w-5 text-green-500"></i>
+                                <p class="ml-3 text-gray-700">VIP community access</p>
+                            </li>
+                        </ul>
+                        <div class="mt-8">
+                            <button class="w-full bg-blue-600 hover:bg-blue-700 text-white px-4 py-3 rounded-md font-medium">Subscribe Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Payment Methods -->
+            <div class="mt-16 text-center">
+                <h3 class="text-lg font-medium text-gray-900 mb-4">We Accept</h3>
+                <div class="flex justify-center space-x-8">
+                    <div class="bg-white p-4 rounded-lg shadow-sm">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Paypal_2014_logo.png" alt="PayPal" class="h-12">
+                    </div>
+                    <div class="bg-white p-4 rounded-lg shadow-sm">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Stripe_logo%2C_revised_2016.png" alt="Stripe" class="h-12">
+                    </div>
+                    <div class="bg-white p-4 rounded-lg shadow-sm">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/7/72/Paystack.png" alt="Paystack" class="h-12">
+                    </div>
+                    <div class="bg-white p-4 rounded-lg shadow-sm">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/7/77/Flutterwave_logo.png" alt="Flutterwave" class="h-12">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">What Our Traders Say</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">Don't just take our word for it - hear from our satisfied users</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-sm" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/1" alt="User" class="w-12 h-12 rounded-full">
+                        <div class="ml-4">
+                            <h4 class="font-semibold">John D.</h4>
+                            <p class="text-gray-600 text-sm">Forex Trader</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700">"MTC Scalper 10 has completely transformed my trading. The signals are incredibly accurate and the bot executes trades faster than I ever could manually. My profits have increased by 300% since I started using it."</p>
+                    <div class="mt-4 flex">
+                        <i data-feather="star" class="text-yellow-400"></i>
+                        <i data-feather="star" class="text-yellow-400"></i>
+                        <i data-feather="star" class="text-yellow-400"></i>
+                        <i data-feather="star" class="text-yellow-400"></i>
+                        <i data-feather="star" class="text-yellow-400"></i>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/2" alt="User" class="w-12 h-12 rounded-full">
+                        <div class="ml-4">
+                            <h4 class="font-semibold">Sarah K.</h4>
+                            <p class="text-gray-600 text-sm">Beginner Trader</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700">"As someone new to forex trading, I was hesitant about using a bot. But MTC Scalper 10 made it so easy to get started. The setup was simple and the customer support team walked me through everything. I'm now making consistent profits!"</p>
+                    <div class="mt-4 flex">
+                        <i data-feather="star" class="text-yellow-400"></i>
+                        <i data-feather="star" class="text-yellow-400"></i>
+                        <i data-feather="star" class="text-yellow-400"></i>
+                        <i data-feather="star" class="text-yellow-400"></i>
+                        <i data-feather="star" class="text-yellow-400"></i>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm" data-aos="fade-up" data-aos-delay="300">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/3" alt="User" class="w-12 h-12 rounded-full">
+                        <div class="ml-4">
+                            <h4 class="font-semibold">Michael T.</h4>
+                            <p class="text-gray-600 text-sm">Professional Trader</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700">"I've been trading forex for 10 years and have tried numerous bots and indicators. MTC Scalper 10 stands out for its reliability and consistent performance. It complements my manual trading strategy perfectly and has become an essential tool in my trading arsenal."</p>
+                    <div class="mt-4 flex">
+                        <i data-feather="star" class="text-yellow-400"></i>
+                        <i data-feather="star" class="text-yellow-400"></i>
+                        <i data-feather="star" class="text-yellow-400"></i>
+                        <i data-feather="star" class="text-yellow-400"></i>
+                        <i data-feather="star" class="text-yellow-400"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Frequently Asked Questions</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">Find answers to common questions about MTC Scalper 10</p>
+            </div>
+            <div class="max-w-3xl mx-auto">
+                <div class="space-y-6">
+                    <div class="border border-gray-200 rounded-lg overflow-hidden" data-aos="fade-up">
+                        <button class="faq-question w-full flex justify-between items-center p-6 text-left focus:outline-none">
+                            <h3 class="text-lg font-medium text-gray-900">What is MTC Scalper 10?</h3>
+                            <i data-feather="chevron-down" class="text-gray-500 transform transition-transform duration-200"></i>
+                        </button>
+                        <div class="faq-answer px-6 pb-6 hidden">
+                            <p class="text-gray-600">MTC Scalper 10 is an advanced forex trading bot designed for scalping and smart money trading strategies. It analyzes market conditions in real-time, identifies high-probability trading opportunities, and executes trades automatically with precision and speed.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="border border-gray-200 rounded-lg overflow-hidden" data-aos="fade-up">
+                        <button class="faq-question w-full flex justify-between items-center p-6 text-left focus:outline-none">
+                            <h3 class="text-lg font-medium text-gray-900">How do I install MTC Scalper 10?</h3>
+                            <i data-feather="chevron-down" class="text-gray-500 transform transition-transform duration-200"></i>
+                        </button>
+                        <div class="faq-answer px-6 pb-6 hidden">
+                            <p class="text-gray-600">After subscribing, you'll receive detailed installation instructions via email. The setup process is straightforward and typically takes less than 10 minutes. Our support team is also available to guide you through the installation if needed.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="border border-gray-200 rounded-lg overflow-hidden" data-aos="fade-up">
+                        <button class="faq-question w-full flex justify-between items-center p-6 text-left focus:outline-none">
+                            <h3 class="text-lg font-medium text-gray-900">Which brokers does MTC Scalper 10 support?</h3>
+                            <i data-feather="chevron-down" class="text-gray-500 transform transition-transform duration-200"></i>
+                        </button>
+                        <div class="faq-answer px-6 pb-6 hidden">
+                            <p class="text-gray-600">MTC Scalper 10 is compatible with all major forex brokers including MetaTrader 4 and MetaTrader 5 platforms. Some of the supported brokers include IC Markets, Pepperstone, FXTM, HotForex, and many more. If you have a specific broker in mind, please contact us to confirm compatibility.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="border border-gray-200 rounded-lg overflow-hidden" data-aos="fade-up">
+                        <button class="faq-question w-full flex justify-between items-center p-6 text-left focus:outline-none">
+                            <h3 class="text-lg font-medium text-gray-900">Is there customer support available?</h3>
+                            <i data-feather="chevron-down" class="text-gray-500 transform transition-transform duration-200"></i>
+                        </button>
+                        <div class="faq-answer px-6 pb-6 hidden">
+                            <p class="text-gray-600">Yes, we offer 24/7 customer support via email and WhatsApp. Our average response time is under 2 hours. Higher-tier subscribers receive priority support and dedicated account managers for faster resolution of any issues.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="border border-gray-200 rounded-lg overflow-hidden" data-aos="fade-up">
+                        <button class="faq-question w-full flex justify-between items-center p-6 text-left focus:outline-none">
+                            <h3 class="text-lg font-medium text-gray-900">Can I use MTC Scalper 10 on multiple accounts?</h3>
+                            <i data-feather="chevron-down" class="text-gray-500 transform transition-transform duration-200"></i>
+                        </button>
+                        <div class="faq-answer px-6 pb-6 hidden">
+                            <p class="text-gray-600">Each subscription allows you to use the bot on one trading account. If you need to run it on multiple accounts simultaneously, you'll need separate subscriptions for each account. Contact us for volume discounts if you're managing multiple accounts.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="border border-gray-200 rounded-lg overflow-hidden" data-aos="fade-up">
+                        <button class="faq-question w-full flex justify-between items-center p-6 text-left focus:outline-none">
+                            <h3 class="text-lg font-medium text-gray-900">Is there a money-back guarantee?</h3>
+                            <i data-feather="chevron-down" class="text-gray-500 transform transition-transform duration-200"></i>
+                        </button>
+                        <div class="faq-answer px-6 pb-6 hidden">
+                            <p class="text-gray-600">We offer a 7-day money-back guarantee for all new subscribers. If you're not satisfied with the performance of MTC Scalper 10 within the first 7 days of your subscription, we'll issue a full refund no questions asked.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="md:flex md:items-center md:space-x-12">
+                <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-6">Get In Touch</h2>
+                    <p class="text-lg text-gray-600 mb-8">Have questions about MTC Scalper 10? Our team is here to help you with any inquiries about our trading bot, pricing, or technical requirements.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 mt-1">
+                                <i data-feather="mail" class="text-blue-600"></i>
+                            </div>
+                            <p class="ml-3 text-gray-700">support@mtcscalper10.com</p>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 mt-1">
+                                <i data-feather="phone" class="text-blue-600"></i>
+                            </div>
+                            <p class="ml-3 text-gray-700">+1 (555) 123-4567</p>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 mt-1">
+                                <i data-feather="message-square" class="text-blue-600"></i>
+                            </div>
+                            <p class="ml-3 text-gray-700">WhatsApp: +1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="mt-8">
+                        <a href="https://wa.me/15551234567" class="inline-flex items-center bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-md text-lg font-medium">
+                            <i data-feather="message-square" class="mr-2"></i> Chat on WhatsApp
+                        </a>
+                    </div>
+                </div>
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <div class="bg-white p-8 rounded-lg shadow-sm">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-6">Send Us a Message</h3>
+                        <form>
+                            <div class="mb-4">
+                                <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Your Name</label>
+                                <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-blue-500 focus:border-blue-500">
+                            </div>
+                            <div class="mb-4">
+                                <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email Address</label>
+                                <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-blue-500 focus:border-blue-500">
+                            </div>
+                            <div class="mb-4">
+                                <label for="subject" class="block text-sm font-medium text-gray-700 mb-1">Subject</label>
+                                <input type="text" id="subject" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-blue-500 focus:border-blue-500">
+                            </div>
+                            <div class="mb-4">
+                                <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+                                <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-blue-500 focus:border-blue-500"></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white px-4 py-3 rounded-md font-medium">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center">
+                        <i data-feather="trending-up" class="h-8 w-8 text-blue-400"></i>
+                        <span class="ml-2 text-xl font-bold">MTC Scalper 10</span>
+                    </div>
+                    <p class="mt-4 text-gray-400">Professional forex trading bot for scalping and smart money trading strategies.</p>
+                    <div class="mt-6 flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i data-feather="facebook"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i data-feather="twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i data-feather="instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i data-feather="linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-white">Home</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-white">About</a></li>
+                        <li><a href="#pricing" class="text-gray-400 hover:text-white">Pricing</a></li>
+                        <li><a href="#testimonials" class="text-gray-400 hover:text-white">Testimonials</a></li>
+                        <li><a href="#faq" class="text-gray-400 hover:text-white">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Legal</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Privacy Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Terms of Service</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Refund Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Risk Disclosure</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Newsletter</h3>
+                    <p class="text-gray-400 mb-4">Subscribe to get trading tips and updates.</p>
+                    <form class="flex">
+                        <input type="email" placeholder="Your email" class="px-4 py-2 rounded-l-md focus:outline-none text-gray-900 w-full">
+                        <button type="submit" class="bg-blue-600 hover:bg-blue-700 px-4 py-2 rounded-r-md">
+                            <i data-feather="send"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div class="mt-12 pt-8 border-t border-gray-800 text-center text-gray-400">
+                <p>&copy; 2023 MTC Scalper 10. All rights reserved.</p>
+                <p class="mt-2 text-sm">Forex trading involves substantial risk of loss and is not suitable for all investors.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        
+        feather.replace();
+        
+        // FAQ toggle functionality
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const answer = question.nextElementSibling;
+                const icon = question.querySelector('i');
+                
+                answer.classList.toggle('hidden');
+                icon.classList.toggle('rotate-180');
+            });
+        });
+        
+        // Currency toggle functionality
+        document.querySelectorAll('.currency-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const currency = btn.dataset.currency;
+                document.querySelectorAll('.currency-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                
+                if (currency === 'usd') {
+                    document.querySelectorAll('.usd-price').forEach(el => el.classList.remove('hidden'));
+                    document.querySelectorAll('.ngn-price').forEach(el => el.classList.add('hidden'));
+                } else {
+                    document.querySelectorAll('.usd-price').forEach(el => el.classList.add('hidden'));
+                    document.querySelectorAll('.ngn-price').forEach(el => el.classList.remove('hidden'));
+                }
+            });
+        });
+    </script>
+</body>
+</html>
